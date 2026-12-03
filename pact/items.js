@@ -66,12 +66,12 @@ window.PACT = {
    ],
    "items": [
     [
-     "marrying within the next three years",
-     "in den nächsten drei jahren heiraten",
-     "nous marier dans les trois prochaines années",
-     "casarnos en los próximos tres años",
-     "الزواج خلال السنوات الثلاث القادمة",
-     "пожениться в ближайшие три года"
+     "getting married",
+     "heiraten",
+     "se marier",
+     "casarnos",
+     "الزواج",
+     "пожениться"
     ],
     [
      "my goal is to be with one partner for life",
@@ -241,22 +241,6 @@ window.PACT = {
      "общие дети"
     ],
     [
-     "our first child within three to five years",
-     "unser erstes kind in den nächsten drei bis fünf jahren",
-     "notre premier enfant d'ici trois à cinq ans",
-     "nuestro primer hijo en los próximos tres a cinco años",
-     "طفلنا الأول خلال ثلاث إلى خمس سنوات",
-     "первый ребёнок в ближайшие три–пять лет"
-    ],
-    [
-     "getting married",
-     "heiraten",
-     "se marier",
-     "casarnos",
-     "الزواج",
-     "пожениться"
-    ],
-    [
      "both of us raising our children together",
      "dass wir beide unsere kinder gemeinsam erziehen",
      "élever nos enfants ensemble, tous les deux",
@@ -308,22 +292,6 @@ window.PACT = {
      "dinero separado: cada uno el suyo",
      "مال منفصل: كل منا يحتفظ بماله",
      "раздельные деньги: у каждого свои"
-    ],
-    [
-     "deciding big purchases together beforehand",
-     "große ausgaben vorher gemeinsam entscheiden",
-     "décider ensemble des grosses dépenses à l'avance",
-     "decidir juntos antes los gastos grandes",
-     "نقرر المشتريات الكبيرة معًا مسبقًا",
-     "решать о крупных тратах вместе заранее"
-    ],
-    [
-     "building a secure future for our family together",
-     "gemeinsam eine sichere zukunft für unsere familie aufbauen",
-     "construire ensemble un avenir sûr pour notre famille",
-     "construir juntos un futuro seguro para nuestra familia",
-     "أن نبني معًا مستقبلًا آمنًا لعائلتنا",
-     "вместе строить надёжное будущее для нашей семьи"
     ]
    ]
   },
@@ -438,20 +406,20 @@ window.PACT = {
    ],
    "items": [
     [
-     "moving in together within the first year",
-     "innerhalb des ersten jahres zusammenziehen",
-     "emménager ensemble dans la première année",
-     "irnos a vivir juntos el primer año",
-     "السكن معًا خلال السنة الأولى",
-     "съехаться в течение первого года"
+     "moving in together at some point",
+     "irgendwann zusammenziehen",
+     "emménager ensemble un jour",
+     "irnos a vivir juntos algún día",
+     "أن نسكن معًا في وقت ما",
+     "когда-нибудь съехаться"
     ],
     [
-     "sharing housework equally",
-     "den haushalt gleich aufteilen",
-     "partager les tâches ménagères à égalité",
-     "repartir las tareas de casa a partes iguales",
-     "تقسيم أعمال البيت بالتساوي",
-     "делить домашние дела поровну"
+     "at home, i take care of everything as if i lived alone, without relying on you",
+     "im haushalt kümmere ich mich um alles, als würde ich allein leben, ohne mich auf dich zu verlassen",
+     "à la maison, je m'occupe de tout comme si je vivais en solo, sans compter sur toi",
+     "en casa me ocupo de todo como si viviera por mi cuenta, sin contar contigo",
+     "في البيت أهتم بكل شيء كأنني أعيش وحدي، دون الاعتماد عليك",
+     "дома я беру всё на себя, как будто живу без партнёра, не полагаясь на тебя"
     ],
     [
      "regular time alone for each of us",
@@ -574,14 +542,6 @@ window.PACT = {
      "guardarme algunas cosas para mí, también ante ti",
      "أن أحتفظ ببعض الأمور لنفسي، حتى عنك",
      "держать кое-что при себе, даже от тебя"
-    ],
-    [
-     "a fight that clears the air, even if it gets loud",
-     "ein streit, der die luft reinigt, auch wenn es laut wird",
-     "une dispute qui crève l'abcès, même si ça monte d'un ton",
-     "una pelea que despeja el ambiente, aunque se levante la voz",
-     "شجار يصفّي الأجواء، حتى لو ارتفعت الأصوات",
-     "ссора, которая разряжает обстановку, даже если становится громко"
     ],
     [
      "some distance after a fight, until you come to me",
@@ -895,20 +855,12 @@ window.PACT = {
      "твои извинения первыми, даже если виноваты оба"
     ],
     [
-     "time to think on my own before i admit you might be right",
-     "erst in ruhe nachdenken, bevor ich zugebe, dass du recht haben könntest",
-     "un temps de réflexion seul avant d'admettre que tu as peut-être raison",
-     "tiempo para pensar a solas antes de admitir que quizá tienes razón",
-     "وقت للتفكير وحدي قبل أن أعترف بأنك قد تكون على حق",
-     "время подумать в одиночку, прежде чем признать, что правда может быть на твоей стороне"
-    ],
-    [
-     "sticking to a decision once i have made it, even if you see it differently",
-     "bei einer entscheidung bleiben, wenn ich sie einmal getroffen habe, auch wenn du es anders siehst",
-     "m'en tenir à une décision une fois prise, même si tu vois les choses autrement",
-     "mantener una decisión una vez tomada, aunque tú lo veas de otra manera",
-     "التمسك بقرار بعد أن أتخذه، حتى لو رأيت الأمر بشكل مختلف",
-     "держаться принятого решения, даже если ты видишь это иначе"
+     "staying consistent: a decision i have made stays made, even if i have learned more since",
+     "konsequent bleiben: eine entscheidung, die ich einmal getroffen habe, ändere ich nicht mehr, auch wenn ich inzwischen mehr weiß",
+     "rester constant : une décision que j'ai prise, je ne la change plus, même si j'en sais plus depuis",
+     "ser coherente: una decisión que he tomado ya no la cambio, aunque ahora sepa más",
+     "أن أبقى ثابتًا: القرار الذي اتخذته لا أغيّره، حتى لو عرفت أكثر منذ ذلك الحين",
+     "последовательность: однажды принятое решение я больше не меняю, даже если с тех пор мне стало известно больше"
     ],
     [
      "you giving in when we can't agree on something small",
@@ -925,22 +877,6 @@ window.PACT = {
      "cambiar de opinión cuando tienes un argumento mejor",
      "أن أغيّر رأيي حين تأتي بحجة أفضل",
      "менять своё мнение, когда у тебя есть довод получше"
-    ],
-    [
-     "hearing from you, straight, when i was wrong",
-     "von dir klar hören, wenn ich falsch lag",
-     "t'entendre me dire franchement quand j'ai eu tort",
-     "que me digas claramente cuando me he equivocado",
-     "أن تقول لي بصراحة حين أكون مخطئًا",
-     "прямо слышать от тебя о моей ошибке"
-    ],
-    [
-     "you telling me i was right, once things have calmed down",
-     "dass du mir recht gibst, wenn sich alles beruhigt hat",
-     "que tu me donnes raison, une fois que tout s'est calmé",
-     "que me des la razón cuando todo se haya calmado",
-     "أن تعترف بأنني كنت على حق بعد أن تهدأ الأمور",
-     "признание моей правоты с твоей стороны, когда всё уляжется"
     ]
    ]
   },
@@ -1128,6 +1064,24 @@ window.PACT = {
    ]
   }
  ],
+ "self": [
+  "at home, i take care of everything as if i lived alone, without relying on you",
+  "when you reach out after a fight, i need a while before i can take your hand",
+  "explaining why i acted the way i did, before i say sorry",
+  "when you hurt me, i show it first through my mood, not in words",
+  "when i go quiet, you should know what is wrong without me telling you",
+  "when i'm angry with you, i answer your messages later on purpose",
+  "after a fight, i am the one who comes to you first",
+  "saying in words what bothers me, the same day",
+  "when we fight, what happened before counts too",
+  "taking back something i said in anger, on my own",
+  "staying consistent: a decision i have made stays made, even if i have learned more since",
+  "changing my mind when you bring a better argument",
+  "being prepared for the worst, so nothing can disappoint me",
+  "seeing the good in people first, until they show me otherwise",
+  "at the end of the day, talking first about what was good"
+ ],
+ "scale_self": [["that's me", "trifft zu", "c'est moi", "así soy yo", "هذا أنا", "это про меня"], ["mostly", "eher ja", "plutôt oui", "más bien sí", "إلى حد ما", "скорее да"], ["not really", "eher nein", "plutôt non", "más bien no", "ليس تمامًا", "скорее нет"], ["not me", "trifft nicht zu", "ce n'est pas moi", "no soy yo", "ليس أنا", "это не про меня"]],
  "insights": [
   {
    "id": "trust",
@@ -1217,13 +1171,6 @@ window.PACT = {
    "id": "anger",
    "when": [
     [
-     "a fight that clears the air, even if it gets loud",
-     [
-      1,
-      2
-     ]
-    ],
-    [
      "you staying calm when i explode, until i have calmed down",
      [
       1,
@@ -1266,13 +1213,7 @@ window.PACT = {
      ]
     ],
     [
-     "time to think on my own before i admit you might be right",
-     [
-      1
-     ]
-    ],
-    [
-     "sticking to a decision once i have made it, even if you see it differently",
+     "staying consistent: a decision i have made stays made, even if i have learned more since",
      [
       1,
       2
@@ -1289,18 +1230,6 @@ window.PACT = {
      "changing my mind when you bring a better argument",
      [
       4
-     ]
-    ],
-    [
-     "hearing from you, straight, when i was wrong",
-     [
-      4
-     ]
-    ],
-    [
-     "you telling me i was right, once things have calmed down",
-     [
-      1
      ]
     ],
     [
@@ -1383,6 +1312,8 @@ window.PACT = {
   }
  ],
  "ui": {
+  "self_h": ["how each of you is", "wie jeder von euch ist", "comment est chacun de vous", "cómo es cada uno", "كيف هو كل واحد منكما", "какой каждый из вас"],
+  "self_note": ["these describe you, they are not wishes. they do not count towards the fit.", "das beschreibt euch selbst, keine wünsche. es zählt nicht zur passung.", "cela vous décrit, ce ne sont pas des souhaits. cela ne compte pas dans l'accord.", "esto os describe, no son deseos. no cuenta para la compatibilidad.", "هذا يصفكما، وليس أمنيات. لا يُحسب في التوافق.", "это описывает вас, а не желания. в совпадение не входит."],
   "pure_says": ["what pure says", "was pure dazu sagt", "ce que pure en dit", "lo que dice pure", "ما يقوله pure", "что говорит pure"],
   "pure_says_note": ["read from your own answers, in the light of pure. trust is the foundation.", "aus euren eigenen antworten gelesen, im licht von pure. vertrauen ist das fundament.", "lu dans vos propres réponses, à la lumière de pure. la confiance est le fondement.", "leído en vuestras propias respuestas, a la luz de pure. la confianza es el fundamento.", "مقروء من إجاباتكما، في ضوء pure. الثقة هي الأساس.", "прочитано по вашим собственным ответам, в свете pure. в основе всего доверие."],
   "pure_says_none": ["nothing in these answers points to control, silence, anger, ego or a grey view.", "nichts in diesen antworten deutet auf kontrolle, schweigen, wut, ego oder einen grauen blick.", "rien dans ces réponses ne montre du contrôle, du silence, de la colère, de l'ego ou un regard gris.", "nada en estas respuestas apunta a control, silencio, ira, ego o una mirada gris.", "لا شيء في هذه الإجابات يشير إلى سيطرة أو صمت أو غضب أو أنا أو نظرة رمادية.", "ничто в этих ответах не указывает на контроль, молчание, гнев, эго или серый взгляд."],

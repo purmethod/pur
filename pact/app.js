@@ -2,12 +2,17 @@
 // nothing is stored on a server: the answers travel in the part of the link after #, which browsers never send.
 (function () {
   const P = window.PACT;
-  const VERSION = 14; // links of another version are not read: pact is still in development
+  const VERSION = 15; // links of another version are not read: pact is still in development
   const ITEMS = P.areas.flatMap((a) => a.items);
+  // statements that describe a person (how i am) take their own scale and stay out of the fit
+  const en = (it) => (Array.isArray(it) ? it[0] : (it.c || it.m)[0]);
+  const SELF = new Set(P.self || []);
+  const isSelf = (it) => SELF.has(en(it));
+  const scaleFor = (it) => (isSelf(it) ? P.scale_self : P.scale);
   const OWN_MAX = 5, OWN_LEN = 140, NAME_LEN = 30;
   const app = document.getElementById("app");
   const bar = document.getElementById("bar");
-  const KEY = "pure-pact-v14";
+  const KEY = "pure-pact-v15";
 
   // ---------- link encoding ----------
   const b64 = (s) => btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
@@ -153,11 +158,11 @@
       el("p", { class: "fine" }, T("privacy"))));
   }
 
-  function rateRow(text, value, set) {
+  function rateRow(text, value, set, scale = P.scale) {
     return el("div", { class: "row" },
       el("p", { class: "stmt" }, text),
       el("div", { class: "seg", role: "group", "aria-label": text },
-        P.scale.map((s, k) => el("button", { type: "button", class: "s" + (k + 1), "aria-pressed": String(value === k + 1),
+        scale.map((s, k) => el("button", { type: "button", class: "s" + (k + 1), "aria-pressed": String(value === k + 1),
           onclick: () => set(value === k + 1 ? 0 : k + 1) }, L(s)))));
   }
 
@@ -169,7 +174,7 @@
       el("h2", {}, L(area.t)),
       area.note ? el("p", { class: "lead area-note" }, L(area.note)) : null,
       el("p", { class: "fine" }, T("rate_hint")),
-      el("div", { class: "rows" }, area.items.map((it, k) => rateRow(say(it, st.me.g), st.me.r[offset + k], (v) => { st.me.r[offset + k] = v; persist(); render(); }))),
+      el("div", { class: "rows" }, area.items.map((it, k) => rateRow(say(it, st.me.g), st.me.r[offset + k], (v) => { st.me.r[offset + k] = v; persist(); render(); }, scaleFor(it)))),
       nav(i - 1, i + 1, T("next"))));
   }
 
@@ -260,7 +265,6 @@
   // what pure says (paul, 3.12.): some answers show control, silence or ego. each person sees, from their own
   // answers, what pure says about it. trust is the foundation; control is mistrust.
   function pureBlock(a, b) {
-    const en = (it) => (Array.isArray(it) ? it[0] : (it.c || it.m)[0]);
     const texts = ITEMS.map(en);
     const one = (p) => {
       const hits = (P.insights || []).map((ins) => ({
@@ -274,7 +278,7 @@
               el("p", {}, L(ins.x)),
               el("ul", { class: "cmps" }, why.map((w) => el("li", { class: "cmp" },
                 el("p", { class: "stmt" }, shared(ITEMS[w.k])),
-                el("p", { class: "both" }, el("b", { class: "v" + p.r[w.k] }, L(P.scale[p.r[w.k] - 1]))))))))
+                el("p", { class: "both" }, el("b", { class: "v" + p.r[w.k] }, L(scaleFor(ITEMS[w.k])[p.r[w.k] - 1]))))))))
           : el("p", { class: "fine" }, T("pure_says_none")));
     };
     return el("div", { class: "loved pure-says" }, el("h3", {}, T("pure_says")), el("p", { class: "fine" }, T("pure_says_note")), one(a), one(b));
@@ -282,7 +286,15 @@
 
   function renderResult({ a, b, mine }) {
     const rows = { break: [], talk: [], fit: [] };
-    ITEMS.forEach((it, k) => { const v = verdict(a.r[k], b.r[k]); if (v) rows[v].push({ t: shared(it), x: a.r[k], y: b.r[k] }); });
+    const selves = [];
+    ITEMS.forEach((it, k) => {
+      if (isSelf(it)) { if (a.r[k] || b.r[k]) selves.push({ t: shared(it), x: a.r[k], y: b.r[k] }); return; }
+      const v = verdict(a.r[k], b.r[k]); if (v) rows[v].push({ t: shared(it), x: a.r[k], y: b.r[k] });
+    });
+    const selfLabel = (v) => (v ? L(P.scale_self[v - 1]) : "—");
+    const selfBlock = selves.length ? el("div", { class: "loved" }, el("h3", {}, T("self_h")), el("p", { class: "fine" }, T("self_note")),
+      el("ul", { class: "cmps" }, selves.map((r) => el("li", { class: "cmp" }, el("p", { class: "stmt" }, r.t),
+        el("p", { class: "both" }, el("span", {}, a.n + ": ", el("b", { class: "v" + r.x }, selfLabel(r.x))), el("span", {}, b.n + ": ", el("b", { class: "v" + r.y }, selfLabel(r.y)))))))) : null;
     const total = rows.break.length + rows.talk.length + rows.fit.length;
     const pct = total ? Math.round((rows.fit.length / total) * 100) : 0;
     const label = (v) => (v ? L(P.scale[v - 1]) : "—");
@@ -303,6 +315,7 @@
       el("h3", {}, T("fits") + " · " + rows.fit.length),
       rows.fit.length > 6 ? el("button", { type: "button", class: "ghost small", onclick: (e) => { fitList.hidden = false; e.target.remove(); } }, T("show")) : null,
       fitList,
+      selfBlock,
       pureBlock(a, b),
       (a.o.length || b.o.length) ? el("h3", {}, T("owns")) : null,
       ownBlock(a), ownBlock(b),
