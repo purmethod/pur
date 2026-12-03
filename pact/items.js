@@ -799,44 +799,36 @@ window.PACT = {
    ],
    "items": [
     [
-     "letting you feel that i am hurt, before i say why",
-     "dich spüren lassen, dass ich verletzt bin, bevor ich sage, warum",
-     "te faire sentir ma blessure avant de dire pourquoi",
-     "hacerte sentir que algo me dolió, antes de decir por qué",
-     "أن أجعلك تشعر بجرحي قبل أن أقول السبب",
-     "дать тебе почувствовать мою обиду, прежде чем сказать почему"
+     "when you hurt me, i show it first through my mood, not in words",
+     "wenn du mich verletzt, zeige ich es dir zuerst mit meiner laune, nicht mit worten",
+     "quand tu me blesses, je te le montre d'abord par mon humeur, pas par des mots",
+     "cuando me hieres, te lo muestro primero con mi humor, no con palabras",
+     "حين تجرحني، أُظهر لك ذلك أولًا بمزاجي، لا بالكلمات",
+     "когда ты меня ранишь, я сначала показываю это настроением, а не словами"
     ],
     [
-     "you guessing what is wrong when i go quiet",
-     "dass du errätst, was los ist, wenn ich still werde",
-     "que tu devines ce qui ne va pas quand je me tais",
-     "que adivines qué pasa cuando me callo",
-     "أن تخمّن ما الخطب عندما أصمت",
-     "когда я замолкаю, ты угадываешь, что не так"
+     "when i go quiet, you should know what is wrong without me telling you",
+     "wenn ich still werde, musst du wissen, was los ist, ohne dass ich es dir sage",
+     "quand je me tais, tu dois savoir ce qui ne va pas sans que je te le dise",
+     "cuando dejo de hablar, tienes que saber qué pasa sin que te lo diga",
+     "حين أصمت، عليك أن تعرف ما الأمر دون أن أقوله لك",
+     "когда я замолкаю, тебе нужно понять, в чём дело, без моих слов"
     ],
     [
-     "waiting before i reply when i am upset with you, so you notice",
-     "mit der antwort warten, wenn ich sauer auf dich bin, damit du es merkst",
-     "attendre avant de répondre quand je t'en veux, pour que tu le remarques",
-     "tardar en responder cuando algo tuyo me molesta, para que lo notes",
-     "أن أتأخر في الرد عندما يغضبني شيء منك، لكي تلاحظ",
-     "тянуть с ответом, когда я на тебя злюсь, чтобы это было заметно"
+     "when i'm angry with you, i answer your messages later on purpose",
+     "wenn ich sauer auf dich bin, antworte ich dir absichtlich später",
+     "quand je t'en veux, je réponds exprès plus tard à tes messages",
+     "cuando me enfado contigo, respondo a tus mensajes más tarde a propósito",
+     "حين أغضب منك، أرد على رسائلك متأخرًا عن قصد",
+     "когда я злюсь на тебя, я нарочно отвечаю на твои сообщения позже"
     ],
     [
-     "testing whether you will fight for me",
-     "testen, ob du um mich kämpfst",
-     "tester si tu vas te battre pour moi",
-     "poner a prueba si luchas por mí",
-     "أن أختبر إن كنت ستتمسك بي",
-     "проверять, будешь ли ты за меня бороться"
-    ],
-    [
-     "being the first to reach out after a fight",
-     "nach einem streit als erstes auf dich zugehen",
-     "faire le premier pas après une dispute",
-     "dar el primer paso después de una pelea",
-     "أن أبادر أولًا بعد الخلاف",
-     "делать первый шаг после ссоры"
+     "after a fight, i am the one who comes to you first",
+     "nach einem streit gehe ich als erstes auf dich zu",
+     "après une dispute, c'est moi qui viens vers toi en premier",
+     "después de una pelea, soy yo quien se acerca a ti primero",
+     "بعد الشجار، أنا من يبادر بالاقتراب منك أولًا",
+     "после ссоры я первым делом иду к тебе навстречу"
     ],
     [
      "saying in words what bothers me, the same day",
@@ -847,20 +839,12 @@ window.PACT = {
      "в тот же день сказать словами, что меня задевает"
     ],
     [
-     "a sharp remark or a bit of irony when something bothers me",
-     "eine spitze bemerkung oder etwas ironie, wenn mich etwas stört",
-     "une remarque piquante ou un peu d'ironie quand quelque chose me dérange",
-     "un comentario afilado o algo de ironía cuando algo me molesta",
-     "تعليق لاذع أو قليل من السخرية عندما يزعجني شيء",
-     "колкое замечание или немного иронии, когда меня что-то задевает"
-    ],
-    [
-     "bringing up old mistakes when we fight",
-     "im streit alte fehler wieder auf den tisch bringen",
-     "ressortir de vieilles erreurs pendant une dispute",
-     "sacar errores viejos cuando discutimos",
-     "إعادة فتح الأخطاء القديمة أثناء الخلاف",
-     "вспоминать старые ошибки во время ссоры"
+     "when we fight, what happened before counts too",
+     "im streit zählt auch, was früher passiert ist",
+     "dans une dispute, ce qui s'est passé avant compte aussi",
+     "en una pelea, también cuenta lo que pasó antes",
+     "في الشجار، يُحسب أيضًا ما حدث من قبل",
+     "в ссоре считается и то, что было раньше"
     ],
     [
      "taking back something i said in anger, on my own",
@@ -1092,21 +1076,21 @@ window.PACT = {
    "id": "silence",
    "when": [
     [
-     "letting you feel that i am hurt, before i say why",
+     "when you hurt me, i show it first through my mood, not in words",
      [
       1,
       2
      ]
     ],
     [
-     "you guessing what is wrong when i go quiet",
+     "when i go quiet, you should know what is wrong without me telling you",
      [
       1,
       2
      ]
     ],
     [
-     "waiting before i reply when i am upset with you, so you notice",
+     "when i'm angry with you, i answer your messages later on purpose",
      [
       1,
       2
@@ -1114,13 +1098,6 @@ window.PACT = {
     ],
     [
      "some distance after a fight, until you come to me",
-     [
-      1,
-      2
-     ]
-    ],
-    [
-     "testing whether you will fight for me",
      [
       1,
       2
