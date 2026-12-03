@@ -754,12 +754,12 @@ window.PACT = {
      "время, когда я вне связи, и объяснять это не нужно"
     ],
     [
-     "weeks or months apart, for travel or work, and still close",
-     "wochen oder monate getrennt, für reisen oder arbeit, und trotzdem nah",
-     "des semaines ou des mois séparés, pour voyager ou travailler, et pourtant proches",
-     "semanas o meses separados, por viajes o trabajo, y aun así cerca",
-     "أسابيع أو أشهر بعيدين، للسفر أو العمل، ومع ذلك قريبين",
-     "недели или месяцы врозь, из-за поездок или работы, и всё равно близко"
+     "apart for weeks or months, for travel or work: an invisible bond, knowing we belong together wherever we are in the world",
+     "wochen oder monate getrennt, für reisen oder arbeit: ein unsichtbares band, und wir wissen, dass wir zusammengehören, egal wo auf der welt wir sind",
+     "séparés des semaines ou des mois, pour voyager ou travailler : un lien invisible, et nous savons que nous nous appartenons, où que nous soyons dans le monde",
+     "separados semanas o meses, por viajes o trabajo: un lazo invisible, y sabemos que nos pertenecemos, estemos donde estemos en el mundo",
+     "منفصلان لأسابيع أو أشهر، للسفر أو العمل: رابط خفي، ونعرف أننا لبعضنا، أينما كنا في العالم",
+     "недели или месяцы врозь, из-за поездок или работы: невидимая связь, и мы знаем, что принадлежим друг другу, где бы в мире мы ни были"
     ],
     [
      "a bond that holds anywhere in the world, with no daily proof needed",
