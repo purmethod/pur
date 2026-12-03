@@ -66,28 +66,28 @@ window.PACT = {
    ],
    "items": [
     [
-     "marrying within the next two years",
-     "in den nächsten zwei jahren heiraten",
-     "nous marier dans les deux prochaines années",
-     "casarnos en los próximos dos años",
-     "الزواج خلال السنتين القادمتين",
-     "пожениться в ближайшие два года"
+     "marrying within the next three years",
+     "in den nächsten drei jahren heiraten",
+     "nous marier dans les trois prochaines années",
+     "casarnos en los próximos tres años",
+     "الزواج خلال السنوات الثلاث القادمة",
+     "пожениться в ближайшие три года"
     ],
     [
-     "knowing within the first months whether this is for life",
-     "in den ersten monaten wissen, ob es für immer ist",
-     "savoir dans les premiers mois si c'est pour la vie",
-     "saber en los primeros meses si es para toda la vida",
-     "أن أعرف في الأشهر الأولى إن كانت هذه علاقة العمر",
-     "в первые месяцы понять, на всю ли это жизнь"
+     "my goal is to be with one partner for life",
+     "mein ziel ist es, für immer mit einem partner zusammen zu sein",
+     "mon but est de partager ma vie avec un seul partenaire, pour toujours",
+     "mi objetivo es estar con una sola pareja para toda la vida",
+     "هدفي أن أكون مع شريك واحد مدى الحياة",
+     "моя цель: быть с одним партнёром на всю жизнь"
     ],
     [
-     "taking our time: getting to know each other long before we commit",
-     "uns zeit lassen: uns lange kennenlernen, bevor wir uns festlegen",
-     "prendre notre temps : apprendre à nous connaître longtemps avant de nous engager",
-     "tomarnos tiempo: conocernos mucho antes de comprometernos",
-     "أن نأخذ وقتنا: نتعرف طويلًا قبل أن نلتزم",
-     "время на знакомство: долго узнавать друг друга, прежде чем связать себя обязательствами"
+     "getting to know each other really well before we commit",
+     "uns richtig gut kennenlernen, bevor wir uns festlegen",
+     "apprendre à vraiment bien nous connaître avant de nous engager",
+     "conocernos de verdad antes de comprometernos",
+     "أن نتعرّف على بعضنا جيدًا قبل أن نلتزم",
+     "по-настоящему хорошо узнать друг друга, прежде чем связать себя обязательствами"
     ],
     [
      "saying early and clearly what i want from us",
@@ -96,14 +96,6 @@ window.PACT = {
      "decir pronto y con claridad lo que quiero de nosotros",
      "أن أقول مبكرًا وبوضوح ما أنتظره منا",
      "рано и ясно сказать, чего я жду от нас"
-    ],
-    [
-     "keeping my options open until i am sure about you",
-     "mir andere optionen offenhalten, bis ich mir bei dir sicher bin",
-     "garder d’autres options ouvertes, le temps d’avoir une certitude sur toi",
-     "mantener otras opciones abiertas hasta tener claro lo nuestro",
-     "إبقاء خيارات أخرى مفتوحة حتى أتأكد منك",
-     "держать другие варианты открытыми, пока нет уверенности в нас"
     ]
    ]
   },
