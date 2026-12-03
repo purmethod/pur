@@ -576,12 +576,12 @@ window.PACT = {
      "держать кое-что при себе, даже от тебя"
     ],
     [
-     "letting my anger out in a fight, and then it's over",
-     "im streit meine wut rauslassen, danach ist es wieder gut",
-     "laisser sortir ma colère pendant une dispute, et ensuite c'est fini",
-     "soltar mi rabia en una discusión, y después se acabó",
-     "أن أُخرج غضبي في الخلاف، ثم ينتهي الأمر",
-     "выпустить злость в ссоре, и потом всё прошло"
+     "getting loud when i'm angry, and being fine again ten minutes later",
+     "laut werden, wenn ich wütend bin, und zehn minuten später ist alles wieder gut",
+     "hausser le ton quand je suis en colère, et que tout aille bien dix minutes après",
+     "subir la voz cuando me enfado y estar bien de nuevo diez minutos después",
+     "أن أرفع صوتي حين أغضب، ثم يعود كل شيء على ما يرام بعد عشر دقائق",
+     "повысить голос, когда я злюсь, и через десять минут снова всё хорошо"
     ],
     [
      "some distance after a fight, until you come to me",
@@ -877,6 +877,54 @@ window.PACT = {
      "que te disculpes primero, aunque los dos tuviéramos parte de culpa",
      "أن تعتذر أولًا، حتى لو كان لكلينا دور",
      "твои извинения первыми, даже если виноваты оба"
+    ],
+    [
+     "time to think on my own before i admit you might be right",
+     "erst in ruhe nachdenken, bevor ich zugebe, dass du recht haben könntest",
+     "un temps de réflexion seul avant d'admettre que tu as peut-être raison",
+     "tiempo para pensar a solas antes de admitir que quizá tienes razón",
+     "وقت للتفكير وحدي قبل أن أعترف بأنك قد تكون على حق",
+     "время подумать в одиночку, прежде чем признать, что правда может быть на твоей стороне"
+    ],
+    [
+     "sticking to a decision once i have made it, even if you see it differently",
+     "bei einer entscheidung bleiben, wenn ich sie einmal getroffen habe, auch wenn du es anders siehst",
+     "m'en tenir à une décision une fois prise, même si tu vois les choses autrement",
+     "mantener una decisión una vez tomada, aunque tú lo veas de otra manera",
+     "التمسك بقرار بعد أن أتخذه، حتى لو رأيت الأمر بشكل مختلف",
+     "держаться принятого решения, даже если ты видишь это иначе"
+    ],
+    [
+     "you giving in when we can't agree on something small",
+     "dass du nachgibst, wenn wir uns bei einer kleinigkeit nicht einig werden",
+     "que tu cèdes quand on n'arrive pas à s'entendre sur une petite chose",
+     "que cedas cuando no nos ponemos de acuerdo en algo pequeño",
+     "أن تتنازل حين لا نتفق على أمر صغير",
+     "твою уступку, когда мы не можем договориться о мелочи"
+    ],
+    [
+     "changing my mind when you bring a better argument",
+     "meine meinung ändern, wenn du ein besseres argument bringst",
+     "changer d'avis quand tu as un meilleur argument",
+     "cambiar de opinión cuando tienes un argumento mejor",
+     "أن أغيّر رأيي حين تأتي بحجة أفضل",
+     "менять своё мнение, когда у тебя есть довод получше"
+    ],
+    [
+     "hearing from you, straight, when i was wrong",
+     "von dir klar hören, wenn ich falsch lag",
+     "t'entendre me dire franchement quand j'ai eu tort",
+     "que me digas claramente cuando me he equivocado",
+     "أن تقول لي بصراحة حين أكون مخطئًا",
+     "прямо слышать от тебя о моей ошибке"
+    ],
+    [
+     "you telling me i was right, once things have calmed down",
+     "dass du mir recht gibst, wenn sich alles beruhigt hat",
+     "que tu me donnes raison, une fois que tout s'est calmé",
+     "que me des la razón cuando todo se haya calmado",
+     "أن تعترف بأنني كنت على حق بعد أن تهدأ الأمور",
+     "признание моей правоты с твоей стороны, когда всё уляжется"
     ]
    ]
   },
