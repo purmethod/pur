@@ -576,12 +576,12 @@ window.PACT = {
      "держать кое-что при себе, даже от тебя"
     ],
     [
-     "getting loud when i'm angry, and being fine again ten minutes later",
-     "laut werden, wenn ich wütend bin, und zehn minuten später ist alles wieder gut",
-     "hausser le ton quand je suis en colère, et que tout aille bien dix minutes après",
-     "subir la voz cuando me enfado y estar bien de nuevo diez minutos después",
-     "أن أرفع صوتي حين أغضب، ثم يعود كل شيء على ما يرام بعد عشر دقائق",
-     "повысить голос, когда я злюсь, и через десять минут снова всё хорошо"
+     "a fight that clears the air, even if it gets loud",
+     "ein streit, der die luft reinigt, auch wenn es laut wird",
+     "une dispute qui crève l'abcès, même si ça monte d'un ton",
+     "una pelea que despeja el ambiente, aunque se levante la voz",
+     "شجار يصفّي الأجواء، حتى لو ارتفعت الأصوات",
+     "ссора, которая разряжает обстановку, даже если становится громко"
     ],
     [
      "some distance after a fight, until you come to me",
@@ -691,6 +691,38 @@ window.PACT = {
      "ayuda externa ante problemas grandes, por ejemplo terapia de pareja",
      "مساعدة خارجية في المشكلات الكبيرة، مثل الاستشارة الزوجية",
      "помощь со стороны при больших проблемах, например семейный консультант"
+    ],
+    [
+     "you staying calm when i explode, until i have calmed down",
+     "dass du ruhig bleibst, wenn ich explodiere, bis ich mich beruhigt habe",
+     "que tu restes calme quand j'explose, jusqu'à ce que la colère retombe",
+     "que mantengas la calma cuando exploto, hasta que se me pase",
+     "أن تبقى هادئًا حين أنفجر، حتى أهدأ",
+     "твоё спокойствие, когда я взрываюсь, пока я не остыну"
+    ],
+    [
+     "when you reach out after a fight, i need a while before i can take your hand",
+     "wenn du nach einem streit auf mich zukommst, brauche ich eine weile, bis ich deine hand nehmen kann",
+     "quand tu fais le premier pas après une dispute, il me faut un moment avant de pouvoir prendre ta main",
+     "cuando te acercas después de una pelea, necesito un rato antes de poder darte la mano",
+     "حين تقترب مني بعد شجار، أحتاج وقتًا قبل أن أستطيع أن آخذ يدك",
+     "когда ты делаешь шаг навстречу после ссоры, мне нужно время, прежде чем я смогу взять тебя за руку"
+    ],
+    [
+     "putting a small fight aside and enjoying the evening anyway",
+     "einen kleinen streit beiseitelegen und den abend trotzdem genießen",
+     "mettre une petite dispute de côté et profiter quand même de la soirée",
+     "dejar a un lado una pequeña pelea y disfrutar igualmente de la noche",
+     "أن نضع شجارًا صغيرًا جانبًا ونستمتع بالمساء رغم ذلك",
+     "отложить мелкую ссору и всё равно насладиться вечером"
+    ],
+    [
+     "explaining why i acted the way i did, before i say sorry",
+     "erklären, warum ich so gehandelt habe, bevor ich mich entschuldige",
+     "expliquer pourquoi j'ai agi ainsi, avant de m'excuser",
+     "explicar por qué actué así antes de pedir perdón",
+     "أن أشرح لماذا تصرفت هكذا قبل أن أعتذر",
+     "объяснить причины своего поступка, прежде чем извиниться"
     ]
    ]
   },
@@ -913,6 +945,59 @@ window.PACT = {
    ]
   },
   {
+   "id": "outlook",
+   "t": [
+    "how i see the world",
+    "wie ich die welt sehe",
+    "comment je vois le monde",
+    "cómo veo el mundo",
+    "كيف أرى العالم",
+    "как я вижу мир"
+   ],
+   "note": [
+    "no right or wrong. answer with your first feeling.",
+    "kein richtig oder falsch. antworte aus dem ersten gefühl.",
+    "pas de bonne ou de mauvaise réponse. réponds avec ton premier ressenti.",
+    "no hay respuesta correcta o incorrecta. responde con lo primero que sientas.",
+    "لا صواب ولا خطأ. أجب بإحساسك الأول.",
+    "здесь нет правильного или неправильного. отвечай первым чувством."
+   ],
+   "items": [
+    [
+     "being prepared for the worst, so nothing can disappoint me",
+     "auf das schlimmste vorbereitet sein, damit mich nichts enttäuschen kann",
+     "m'attendre au pire, pour que rien ne puisse me décevoir",
+     "esperar lo peor, para que nada pueda decepcionarme",
+     "أن أتوقع الأسوأ حتى لا يخيب أملي شيء",
+     "ждать худшего, чтобы ничто не могло меня разочаровать"
+    ],
+    [
+     "seeing the good in people first, until they show me otherwise",
+     "in menschen zuerst das gute sehen, bis sie mir etwas anderes zeigen",
+     "voir d'abord le bon chez les gens, jusqu'à ce qu'ils me montrent le contraire",
+     "ver primero lo bueno en las personas, hasta que me demuestren lo contrario",
+     "أن أرى الخير في الناس أولًا، حتى يُظهروا لي العكس",
+     "сначала видеть в людях хорошее, пока они не покажут обратное"
+    ],
+    [
+     "at the end of the day, talking first about what was good",
+     "am ende des tages zuerst über das sprechen, was gut war",
+     "en fin de journée, parler d'abord de ce qui était bien",
+     "al final del día, hablar primero de lo que fue bien",
+     "في نهاية اليوم، أن نتحدث أولًا عما كان جيدًا",
+     "в конце дня сначала говорить о том, что было хорошего"
+    ],
+    [
+     "complaining together about what is wrong in the world: it connects us",
+     "gemeinsam darüber schimpfen, was in der welt falsch läuft: das verbindet uns",
+     "râler ensemble sur ce qui ne va pas dans le monde : ça nous rapproche",
+     "quejarnos juntos de lo que va mal en el mundo: eso nos une",
+     "أن نتذمر معًا مما هو خاطئ في العالم: هذا يقرّبنا",
+     "вместе ругать то, что в мире не так: это нас сближает"
+    ]
+   ]
+  },
+  {
    "id": "wishes",
    "t": [
     "my wishes",
@@ -1102,6 +1187,13 @@ window.PACT = {
       1,
       2
      ]
+    ],
+    [
+     "when you reach out after a fight, i need a while before i can take your hand",
+     [
+      1,
+      2
+     ]
     ]
    ],
    "t": [
@@ -1119,6 +1211,41 @@ window.PACT = {
     "la mayoría de las relaciones no mueren en la pelea, sino en el silencio de después. hacer que el otro note la herida, esperar a que pregunte, callar hasta que venga: parece protección, pero es una prueba que el otro solo puede perder. di lo que te molesta, con palabras, el mismo día. así se mantiene la confianza.",
     "معظم العلاقات لا تموت في الشجار، بل في الصمت الذي يليه. أن تجعل الآخر يشعر بجرحك، أن تنتظر حتى يسأل، أن تصمت حتى يأتي إليك: يبدو ذلك حماية، لكنه اختبار لا يستطيع الآخر إلا أن يخسره. قل ما يزعجك بالكلمات، في اليوم نفسه. هكذا تبقى الثقة.",
     "большинство отношений умирает не в ссоре, а в молчании после неё. дать другому почувствовать обиду, ждать, пока он спросит, молчать, пока он не придёт: кажется, что это защита, но это проверка, которую другой может только провалить. скажи словами, что тебя задевает, в тот же день. так сохраняется доверие."
+   ]
+  },
+  {
+   "id": "anger",
+   "when": [
+    [
+     "a fight that clears the air, even if it gets loud",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "you staying calm when i explode, until i have calmed down",
+     [
+      1,
+      2
+     ]
+    ]
+   ],
+   "t": [
+    "hold the fire",
+    "das feuer halten",
+    "tenir le feu",
+    "contener el fuego",
+    "احتواء النار",
+    "держать огонь"
+   ],
+   "x": [
+    "anger is energy. a strong person holds it the way a stove holds fire, without letting it out on the person next to them. a fight that has to explode to clear the air leaves marks, even when it is over ten minutes later.",
+    "wut ist energie. ein starker mensch hält sie, wie ein ofen das feuer hält, ohne sie am menschen neben sich zu entladen. ein streit, der explodieren muss, um die luft zu reinigen, hinterlässt spuren, auch wenn er zehn minuten später vorbei ist.",
+    "la colère est une énergie. une personne forte la tient comme un poêle tient le feu, sans la décharger sur la personne à côté d'elle. une dispute qui doit exploser pour crever l'abcès laisse des traces, même quand elle est finie dix minutes plus tard.",
+    "la ira es energía. una persona fuerte la contiene como una estufa contiene el fuego, sin descargarla en quien tiene al lado. una pelea que tiene que estallar para despejar el ambiente deja marcas, aunque termine diez minutos después.",
+    "الغضب طاقة. الإنسان القوي يحتويه كما يحتوي الموقد النار، دون أن يفرغه على من بجانبه. الشجار الذي يجب أن ينفجر ليصفّي الأجواء يترك أثرًا، حتى لو انتهى بعد عشر دقائق.",
+    "гнев есть энергия. сильный человек держит его, как печь держит огонь, не выплёскивая на того, кто рядом. ссора, которой нужно взорваться, чтобы разрядить обстановку, оставляет следы, даже если через десять минут всё позади."
    ]
   },
   {
@@ -1175,6 +1302,19 @@ window.PACT = {
      [
       1
      ]
+    ],
+    [
+     "explaining why i acted the way i did, before i say sorry",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "putting a small fight aside and enjoying the evening anyway",
+     [
+      4
+     ]
     ]
    ],
    "t": [
@@ -1193,12 +1333,59 @@ window.PACT = {
     "هنا يتكلم الأنا. تلاحظه حين يصبح أن تكون على حق أهم من أن تفهم، وحين يبدو الخلاف كأنه قلة احترام. العلاقة ليست منافسة. من يستطيع أن يقول «أنت على حق» دون أن يضيف شيئًا هو الأقوى.",
     "здесь говорит эго. ты замечаешь его, когда быть правым становится важнее, чем понять, и когда несогласие ощущается как неуважение. отношения не соревнование. сильнее тот, кто может сказать «ты прав» и ничего не добавить."
    ]
+  },
+  {
+   "id": "outlook",
+   "when": [
+    [
+     "being prepared for the worst, so nothing can disappoint me",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "complaining together about what is wrong in the world: it connects us",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "seeing the good in people first, until they show me otherwise",
+     [
+      4
+     ]
+    ],
+    [
+     "at the end of the day, talking first about what was good",
+     [
+      4
+     ]
+    ]
+   ],
+   "t": [
+    "grey or colour",
+    "grau oder bunt",
+    "gris ou en couleurs",
+    "gris o en color",
+    "رمادي أم ملوّن",
+    "серым или цветным"
+   ],
+   "x": [
+    "how you look at the world shapes how you feel, how you think and how you act, and it shapes the person next to you too. heaviness is contagious, and so is lightness. you choose the glasses you look through, every day.",
+    "wie du auf die welt schaust, prägt, wie du dich fühlst, wie du denkst und wie du handelst, und es prägt auch den menschen neben dir. schwere steckt an, leichtigkeit auch. du wählst jeden tag die brille, durch die du schaust.",
+    "ta façon de regarder le monde façonne ce que tu ressens, ce que tu penses et ce que tu fais, et elle façonne aussi la personne à côté de toi. la lourdeur est contagieuse, la légèreté aussi. chaque jour, tu choisis les lunettes à travers lesquelles tu regardes.",
+    "cómo miras el mundo da forma a cómo te sientes, cómo piensas y cómo actúas, y también a la persona que tienes al lado. el peso se contagia, y la ligereza también. cada día eliges las gafas con las que miras.",
+    "طريقة نظرتك إلى العالم تشكّل ما تشعر به وكيف تفكر وكيف تتصرف، وتشكّل أيضًا من بجانبك. الثقل معدٍ، والخفة كذلك. كل يوم تختار النظارة التي تنظر من خلالها.",
+    "то, как ты смотришь на мир, определяет, что ты чувствуешь, как думаешь и как поступаешь, и влияет на человека рядом с тобой. тяжесть заразительна, лёгкость тоже. каждый день ты выбираешь очки, через которые смотришь."
+   ]
   }
  ],
  "ui": {
   "pure_says": ["what pure says", "was pure dazu sagt", "ce que pure en dit", "lo que dice pure", "ما يقوله pure", "что говорит pure"],
   "pure_says_note": ["read from your own answers, in the light of pure. trust is the foundation.", "aus euren eigenen antworten gelesen, im licht von pure. vertrauen ist das fundament.", "lu dans vos propres réponses, à la lumière de pure. la confiance est le fondement.", "leído en vuestras propias respuestas, a la luz de pure. la confianza es el fundamento.", "مقروء من إجاباتكما، في ضوء pure. الثقة هي الأساس.", "прочитано по вашим собственным ответам, в свете pure. в основе всего доверие."],
-  "pure_says_none": ["nothing in these answers points to control, silence or ego.", "nichts in diesen antworten deutet auf kontrolle, schweigen oder ego.", "rien dans ces réponses ne montre du contrôle, du silence ou de l'ego.", "nada en estas respuestas apunta a control, silencio o ego.", "لا شيء في هذه الإجابات يشير إلى سيطرة أو صمت أو أنا.", "ничто в этих ответах не указывает на контроль, молчание или эго."],
+  "pure_says_none": ["nothing in these answers points to control, silence, anger, ego or a grey view.", "nichts in diesen antworten deutet auf kontrolle, schweigen, wut, ego oder einen grauen blick.", "rien dans ces réponses ne montre du contrôle, du silence, de la colère, de l'ego ou un regard gris.", "nada en estas respuestas apunta a control, silencio, ira, ego o una mirada gris.", "لا شيء في هذه الإجابات يشير إلى سيطرة أو صمت أو غضب أو أنا أو نظرة رمادية.", "ничто в этих ответах не указывает на контроль, молчание, гнев, эго или серый взгляд."],
   "tag": [
    "pure pact",
    "pure pact",
