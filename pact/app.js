@@ -348,6 +348,29 @@
     return el("div", { class: "loved" }, el("h3", {}, T("loved")), one(a), one(b));
   }
 
+  // what pure says (paul, 3.12.): some answers show control, silence or ego. each person sees, from their own
+  // answers, what pure says about it. trust is the foundation; control is mistrust.
+  function pureBlock(a, b) {
+    const en = (it) => (Array.isArray(it) ? it[0] : (it.c || it.m)[0]);
+    const texts = ITEMS.map(en);
+    const one = (p) => {
+      const hits = (P.insights || []).map((ins) => ({
+        ins,
+        why: ins.when.map(([t, vals]) => ({ k: texts.indexOf(t), vals })).filter((w) => w.k >= 0 && w.vals.includes(p.r[w.k])),
+      })).filter((x) => x.why.length);
+      return el("div", { class: "ownres" }, el("h4", {}, p.n),
+        hits.length
+          ? hits.map(({ ins, why }) => el("div", { class: "insight" },
+              el("p", { class: "stmt" }, el("b", {}, L(ins.t))),
+              el("p", {}, L(ins.x)),
+              el("ul", { class: "cmps" }, why.map((w) => el("li", { class: "cmp" },
+                el("p", { class: "stmt" }, shared(ITEMS[w.k])),
+                el("p", { class: "both" }, el("b", { class: "v" + p.r[w.k] }, L(P.scale[p.r[w.k] - 1]))))))))
+          : el("p", { class: "fine" }, T("pure_says_none")));
+    };
+    return el("div", { class: "loved pure-says" }, el("h3", {}, T("pure_says")), el("p", { class: "fine" }, T("pure_says_note")), one(a), one(b));
+  }
+
   function renderResult({ a, b, mine }) {
     const rows = { break: [], talk: [], fit: [] };
     ITEMS.forEach((it, k) => { const v = verdict(a.r[k], b.r[k]); if (v) rows[v].push({ t: shared(it), x: a.r[k], y: b.r[k] }); });
@@ -371,6 +394,7 @@
       el("h3", {}, T("fits") + " · " + rows.fit.length),
       rows.fit.length > 6 ? el("button", { type: "button", class: "ghost small", onclick: (e) => { fitList.hidden = false; e.target.remove(); } }, T("show")) : null,
       fitList,
+      pureBlock(a, b),
       (a.o.length || b.o.length) ? el("h3", {}, T("owns")) : null,
       ownBlock(a), ownBlock(b),
       lovedBlock(a, b),
