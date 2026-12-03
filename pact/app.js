@@ -2,7 +2,7 @@
 // nothing is stored on a server: the answers travel in the part of the link after #, which browsers never send.
 (function () {
   const P = window.PACT;
-  const VERSION = 10; // 2: no negations. 3: porn split. 4: "man and woman". 5: "honest with myself". 6: "what i am looking for" and "how we stay in touch". 7: statement 4 asks about keeping options open. 8: area "communication". 9: the first area asks new questions and drops "keeping my options open". 10: two family statements ask new questions
+  const VERSION = 11; // 2: no negations. 3: porn split. 4: "man and woman". 5: "honest with myself". 6: "what i am looking for" and "how we stay in touch". 7: statement 4 asks about keeping options open. 8: area "communication". 9: the first area asks new questions and drops "keeping my options open". 10: two family statements ask new questions. 11: money drops "all our debts", asks about a secure future
   const PORN_V2 = 33; // where the single porn statement sat in version 2 links
   // version 3 to 4: "provide" (20) and "lead" (48) move into the new area at 23, followed by the new feminine statement
   const V3_PROVIDE = 20, V3_LEAD = 48, V4_ROLES = 23;
@@ -50,6 +50,14 @@
     for (const i of [19, 20]) if (i < a.length) a[i] = "0";
     return a.join("");
   }
+  // version 10 to 11 (paul, 3.12.): money statement 25 ("showing each other all our debts") is gone and
+  // 26 ("saving and investing") becomes "building a secure future for our family together" (now 25, cleared)
+  function fromV10(r) {
+    const a = r.split("");
+    if (a.length > 25) a.splice(25, 1);
+    if (a.length > 25) a[25] = "0";
+    return a.join("");
+  }
   function fromV5(r) {
     if (r.length < 52) return r;
     return "0".repeat(5) + r.slice(0, 52) + "0".repeat(8) + r.slice(52);
@@ -58,7 +66,7 @@
   const OWN_MAX = 5, OWN_LEN = 140, NAME_LEN = 30;
   const app = document.getElementById("app");
   const bar = document.getElementById("bar");
-  const KEY = "pure-pact-v10";
+  const KEY = "pure-pact-v11";
 
   // ---------- link encoding ----------
   const b64 = (s) => btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
@@ -69,7 +77,7 @@
   function unpack(s) {
     try {
       const d = JSON.parse(unb64(s));
-      if (!d || ![2, 3, 4, 5, 6, 7, 8, 9, VERSION].includes(d.v) || typeof d.r !== "string") return null;
+      if (!d || ![2, 3, 4, 5, 6, 7, 8, 9, 10, VERSION].includes(d.v) || typeof d.r !== "string") return null;
       // a version 2 answer to "watching porn while we are together" fits neither new statement: both start empty
       let raw = d.v === 2 && d.r.length > PORN_V2 ? d.r.slice(0, PORN_V2) + "00" + d.r.slice(PORN_V2 + 1) : d.r;
       if (d.v < 4) raw = fromV3(raw);
@@ -79,6 +87,7 @@
       if (d.v < 8) raw = fromV7(raw);
       if (d.v < 9) raw = fromV8(raw);
       if (d.v < 10) raw = fromV9(raw);
+      if (d.v < 11) raw = fromV10(raw);
       const r = raw.slice(0, ITEMS.length).split("").map((c) => (/[0-4]/.test(c) ? Number(c) : 0));
       while (r.length < ITEMS.length) r.push(0);
       const o = (Array.isArray(d.o) ? d.o : []).slice(0, OWN_MAX)
@@ -99,7 +108,7 @@
     try {
       const now = JSON.parse(localStorage.getItem(KEY));
       if (now) return now;
-      for (const [key, steps] of [["pure-pact-v9", [fromV9]], ["pure-pact-v8", [fromV8, fromV9]]]) {
+      for (const [key, steps] of [["pure-pact-v10", [fromV10]], ["pure-pact-v9", [fromV9, fromV10]], ["pure-pact-v8", [fromV8, fromV9, fromV10]]]) {
         const old = JSON.parse(localStorage.getItem(key));
         if (!old) continue;
         const up = (m) => (m && Array.isArray(m.r) ? { ...m, r: steps.reduce((r, f) => f(r), m.r.join("")).split("").map(Number) } : m);

@@ -318,20 +318,12 @@ window.PACT = {
      "решать о крупных тратах вместе заранее"
     ],
     [
-     "showing each other all our debts",
-     "dem anderen alle schulden offenlegen",
-     "montrer toutes ses dettes à l'autre",
-     "mostrarnos todas las deudas",
-     "كشف كل الديون للآخر",
-     "открыть друг другу все долги"
-    ],
-    [
-     "saving and investing rather than spending",
-     "sparen und investieren statt konsumieren",
-     "épargner et investir plutôt que consommer",
-     "ahorrar e invertir en lugar de gastar",
-     "الادخار والاستثمار بدل الاستهلاك",
-     "копить и инвестировать вместо трат"
+     "building a secure future for our family together",
+     "gemeinsam eine sichere zukunft für unsere familie aufbauen",
+     "construire ensemble un avenir sûr pour notre famille",
+     "construir juntos un futuro seguro para nuestra familia",
+     "أن نبني معًا مستقبلًا آمنًا لعائلتنا",
+     "вместе строить надёжное будущее для нашей семьи"
     ]
    ]
   },
