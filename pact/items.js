@@ -257,20 +257,20 @@ window.PACT = {
      "пожениться"
     ],
     [
-     "one parent at home with the children in the first years",
-     "ein elternteil bleibt in den ersten jahren mit den kindern zu hause",
-     "un parent à la maison avec les enfants les premières années",
-     "uno de los padres en casa con los hijos los primeros años",
-     "أحد الوالدين في البيت مع الأطفال في السنوات الأولى",
-     "один из родителей дома с детьми в первые годы"
+     "both of us raising our children together",
+     "dass wir beide unsere kinder gemeinsam erziehen",
+     "élever nos enfants ensemble, tous les deux",
+     "criar a nuestros hijos juntos, los dos",
+     "أن نربّي أطفالنا معًا، كلانا",
+     "воспитывать наших детей вместе, вдвоём"
     ],
     [
-     "raising our children in a faith",
-     "unsere kinder im glauben erziehen",
-     "élever nos enfants dans une foi",
-     "criar a nuestros hijos en una fe",
-     "تربية أطفالنا على إيمان",
-     "воспитывать детей в вере"
+     "passing on the right values to our children",
+     "unseren kindern die richtigen werte vermitteln",
+     "transmettre les bonnes valeurs à nos enfants",
+     "transmitir a nuestros hijos los valores correctos",
+     "أن نغرس في أطفالنا القيم الصحيحة",
+     "передавать нашим детям правильные ценности"
     ],
     [
      "being there for our parents, also when they are very old",
