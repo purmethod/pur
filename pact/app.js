@@ -2,74 +2,7 @@
 // nothing is stored on a server: the answers travel in the part of the link after #, which browsers never send.
 (function () {
   const P = window.PACT;
-  const VERSION = 12; // 2: no negations. 3: porn split. 4: "man and woman". 5: "honest with myself". 6: "what i am looking for" and "how we stay in touch". 7: statement 4 asks about keeping options open. 8: area "communication". 9: the first area asks new questions and drops "keeping my options open". 10: two family statements ask new questions. 11: money drops "all our debts", asks about a secure future. 12: clearer anger statement, six statements on stubbornness and ego in "communication"
-  const PORN_V2 = 33; // where the single porn statement sat in version 2 links
-  // version 3 to 4: "provide" (20) and "lead" (48) move into the new area at 23, followed by the new feminine statement
-  const V3_PROVIDE = 20, V3_LEAD = 48, V4_ROLES = 23;
-  function fromV3(r) {
-    if (r.length <= V3_LEAD) return r;
-    const a = r.split("");
-    const provide = a[V3_PROVIDE], lead = a[V3_LEAD];
-    const rest = a.filter((_, i) => i !== V3_PROVIDE && i !== V3_LEAD);
-    rest.splice(V4_ROLES, 0, provide, lead, "0");
-    return rest.join("");
-  }
-  // version 4 to 5: the area at 39-44 asks new questions, so old answers there are cleared,
-  // except "chemical drugs" (43); two new statements follow at 45
-  const V4_HONEST = 39, V4_DRUGS = 43, V4_HONEST_END = 45;
-  function fromV4(r) {
-    if (r.length < V4_HONEST_END) return r;
-    const a = r.split("");
-    for (let i = V4_HONEST; i < V4_HONEST_END; i++) if (i !== V4_DRUGS) a[i] = "0";
-    a.splice(V4_HONEST_END, 0, "0", "0");
-    return a.join("");
-  }
-  // version 5 to 6: "how we stay in touch" (8) after the fights area, which ended at 52, and "what i am looking for" (5) in front
-  // version 6 to 7: statement 4 asked "already imagining the rest of my life with you"; its answer does not carry over
-  function fromV6(r) {
-    return r.length > 4 ? r.slice(0, 4) + "0" + r.slice(5) : r;
-  }
-  // version 7 to 8: "communication" (10) follows "how we stay in touch", which ended at 65
-  function fromV7(r) {
-    return r.length >= 65 ? r.slice(0, 65) + "0".repeat(10) + r.slice(65) : r;
-  }
-  // version 8 to 9 (paul, 3.12.): statements 0 (three years instead of two), 1 (one partner for life) and
-  // 2 (knowing each other really well) ask new questions, so their old answers are cleared; statement 4
-  // ("keeping my options open") is gone, everything after it moves up by one
-  function fromV8(r) {
-    const a = r.split("");
-    for (let i = 0; i < 3 && i < a.length; i++) a[i] = "0";
-    if (a.length > 4) a.splice(4, 1);
-    return a.join("");
-  }
-  // version 9 to 10 (paul, 3.12.): family statements 19 ("one parent at home" becomes "both of us raising our
-  // children together") and 20 ("raising our children in a faith" becomes "passing on the right values")
-  // ask new questions, so their old answers are cleared
-  function fromV9(r) {
-    const a = r.split("");
-    for (const i of [19, 20]) if (i < a.length) a[i] = "0";
-    return a.join("");
-  }
-  // version 10 to 11 (paul, 3.12.): money statement 25 ("showing each other all our debts") is gone and
-  // 26 ("saving and investing") becomes "building a secure future for our family together" (now 25, cleared)
-  function fromV10(r) {
-    const a = r.split("");
-    if (a.length > 25) a.splice(25, 1);
-    if (a.length > 25) a[25] = "0";
-    return a.join("");
-  }
-  // version 11 to 12 (paul, 3.12.): statement 43 (anger) asks a clearer question, so its answer is cleared;
-  // six statements on stubbornness and ego follow "communication", which ended at 72
-  function fromV11(r) {
-    const a = r.split("");
-    if (a.length > 43) a[43] = "0";
-    if (a.length >= 73) a.splice(73, 0, "0", "0", "0", "0", "0", "0");
-    return a.join("");
-  }
-  function fromV5(r) {
-    if (r.length < 52) return r;
-    return "0".repeat(5) + r.slice(0, 52) + "0".repeat(8) + r.slice(52);
-  }
+  const VERSION = 12; // links of another version are not read: pact is still in development
   const ITEMS = P.areas.flatMap((a) => a.items);
   const OWN_MAX = 5, OWN_LEN = 140, NAME_LEN = 30;
   const app = document.getElementById("app");
@@ -85,19 +18,8 @@
   function unpack(s) {
     try {
       const d = JSON.parse(unb64(s));
-      if (!d || ![2, 3, 4, 5, 6, 7, 8, 9, 10, 11, VERSION].includes(d.v) || typeof d.r !== "string") return null;
-      // a version 2 answer to "watching porn while we are together" fits neither new statement: both start empty
-      let raw = d.v === 2 && d.r.length > PORN_V2 ? d.r.slice(0, PORN_V2) + "00" + d.r.slice(PORN_V2 + 1) : d.r;
-      if (d.v < 4) raw = fromV3(raw);
-      if (d.v < 5) raw = fromV4(raw);
-      if (d.v < 6) raw = fromV5(raw);
-      if (d.v === 6) raw = fromV6(raw);
-      if (d.v < 8) raw = fromV7(raw);
-      if (d.v < 9) raw = fromV8(raw);
-      if (d.v < 10) raw = fromV9(raw);
-      if (d.v < 11) raw = fromV10(raw);
-      if (d.v < 12) raw = fromV11(raw);
-      const r = raw.slice(0, ITEMS.length).split("").map((c) => (/[0-4]/.test(c) ? Number(c) : 0));
+      if (!d || d.v !== VERSION || typeof d.r !== "string") return null;
+      const r = d.r.slice(0, ITEMS.length).split("").map((c) => (/[0-4]/.test(c) ? Number(c) : 0));
       while (r.length < ITEMS.length) r.push(0);
       const o = (Array.isArray(d.o) ? d.o : []).slice(0, OWN_MAX)
         .filter((x) => Array.isArray(x) && typeof x[0] === "string")
@@ -112,20 +34,7 @@
   const base = () => location.origin + location.pathname;
 
   // ---------- state ----------
-  // a draft saved by an older version is carried over the same way as an old link
-  const saved = (() => {
-    try {
-      const now = JSON.parse(localStorage.getItem(KEY));
-      if (now) return now;
-      for (const [key, steps] of [["pure-pact-v11", [fromV11]], ["pure-pact-v10", [fromV10, fromV11]], ["pure-pact-v9", [fromV9, fromV10, fromV11]], ["pure-pact-v8", [fromV8, fromV9, fromV10, fromV11]]]) {
-        const old = JSON.parse(localStorage.getItem(key));
-        if (!old) continue;
-        const up = (m) => (m && Array.isArray(m.r) ? { ...m, r: steps.reduce((r, f) => f(r), m.r.join("")).split("").map(Number) } : m);
-        return { ...old, me: up(old.me), reply: up(old.reply) };
-      }
-      return {};
-    } catch { return {}; }
-  })();
+  const saved = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } })();
   const blank = () => ({ n: "", g: "", l: "en", r: ITEMS.map(() => 0), o: [] });
   const valid = (m) => {
     if (!m || !Array.isArray(m.r) || m.r.length > ITEMS.length) return false;
