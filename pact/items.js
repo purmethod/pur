@@ -1059,7 +1059,169 @@ window.PACT = {
    ]
   }
  ],
+ "insights": [
+  {
+   "id": "trust",
+   "when": [
+    [
+     "knowing where you are and who you are texting",
+     [
+      1,
+      2
+     ]
+    ]
+   ],
+   "t": [
+    "trust, not control",
+    "vertrauen, nicht kontrolle",
+    "la confiance, pas le contrôle",
+    "confianza, no control",
+    "الثقة، لا السيطرة",
+    "доверие, а не контроль"
+   ],
+   "x": [
+    "control is mistrust. of course you want to know that the other is safe. but once you check where they are and who they are texting, just to know, it is no longer care. it is mistrust, and no relationship grows on mistrust. the goal is peace love, and peace love is built on one foundation only: deep trust.",
+    "kontrolle ist misstrauen. natürlich willst du wissen, dass der andere sicher ist. aber sobald du prüfst, wo er ist und mit wem er schreibt, nur um es zu wissen, ist es keine fürsorge mehr. es ist misstrauen, und auf misstrauen wächst keine beziehung. das ziel ist peace love, und peace love steht nur auf einem fundament: tiefem vertrauen.",
+    "le contrôle, c'est de la méfiance. bien sûr, tu veux savoir que l'autre est en sécurité. mais dès que tu vérifies où il est et à qui il écrit, juste pour savoir, ce n'est plus de l'attention. c'est de la méfiance, et aucune relation ne grandit sur la méfiance. le but, c'est peace love, et peace love ne se construit que sur un seul fondement : une confiance profonde.",
+    "el control es desconfianza. claro que quieres saber que el otro está bien. pero en cuanto compruebas dónde está y con quién se escribe, solo por saberlo, ya no es cuidado. es desconfianza, y ninguna relación crece sobre la desconfianza. el objetivo es peace love, y peace love solo se construye sobre un fundamento: una confianza profunda.",
+    "السيطرة عدم ثقة. بالطبع تريد أن تعرف أن الآخر بخير. لكن ما إن تتحقق من مكانه ومع من يراسل، لمجرد أن تعرف، فلم يعد ذلك اهتمامًا. إنه عدم ثقة، ولا تنمو علاقة على عدم الثقة. الهدف هو peace love، وpeace love لا يُبنى إلا على أساس واحد: ثقة عميقة.",
+    "контроль означает недоверие. конечно, ты хочешь знать, что другой в безопасности. но как только ты проверяешь, где он и с кем переписывается, просто чтобы знать, это уже не забота. это недоверие, а на недоверии не растут отношения. цель: peace love, и peace love строится только на одном фундаменте: глубоком доверии."
+   ]
+  },
+  {
+   "id": "silence",
+   "when": [
+    [
+     "letting you feel that i am hurt, before i say why",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "you guessing what is wrong when i go quiet",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "waiting before i reply when i am upset with you, so you notice",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "some distance after a fight, until you come to me",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "testing whether you will fight for me",
+     [
+      1,
+      2
+     ]
+    ]
+   ],
+   "t": [
+    "say it in words",
+    "sag es in worten",
+    "dis-le avec des mots",
+    "dilo con palabras",
+    "قلها بالكلمات",
+    "скажи это словами"
+   ],
+   "x": [
+    "most relationships do not die in the fight, but in the silence after it. letting the other feel the hurt, waiting to be asked, staying quiet until they come to you: it feels like protection, but it is a test the other can only fail. say what bothers you, in words, the same day. that is how trust stays.",
+    "die meisten beziehungen sterben nicht im streit, sondern in der stille danach. den anderen spüren lassen, dass man verletzt ist, warten, bis er fragt, schweigen, bis er kommt: es fühlt sich an wie schutz, aber es ist ein test, den der andere nur verlieren kann. sag, was dich stört, in worten, am selben tag. so bleibt vertrauen.",
+    "la plupart des relations ne meurent pas dans la dispute, mais dans le silence qui suit. laisser l'autre sentir la blessure, attendre qu'il demande, se taire jusqu'à ce qu'il vienne : on croit se protéger, mais c'est un test que l'autre ne peut que perdre. dis ce qui te dérange, avec des mots, le jour même. c'est ainsi que la confiance reste.",
+    "la mayoría de las relaciones no mueren en la pelea, sino en el silencio de después. hacer que el otro note la herida, esperar a que pregunte, callar hasta que venga: parece protección, pero es una prueba que el otro solo puede perder. di lo que te molesta, con palabras, el mismo día. así se mantiene la confianza.",
+    "معظم العلاقات لا تموت في الشجار، بل في الصمت الذي يليه. أن تجعل الآخر يشعر بجرحك، أن تنتظر حتى يسأل، أن تصمت حتى يأتي إليك: يبدو ذلك حماية، لكنه اختبار لا يستطيع الآخر إلا أن يخسره. قل ما يزعجك بالكلمات، في اليوم نفسه. هكذا تبقى الثقة.",
+    "большинство отношений умирает не в ссоре, а в молчании после неё. дать другому почувствовать обиду, ждать, пока он спросит, молчать, пока он не придёт: кажется, что это защита, но это проверка, которую другой может только провалить. скажи словами, что тебя задевает, в тот же день. так сохраняется доверие."
+   ]
+  },
+  {
+   "id": "ego",
+   "when": [
+    [
+     "being right at the end of an argument",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "you apologising first, even when we both played a part",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "time to think on my own before i admit you might be right",
+     [
+      1
+     ]
+    ],
+    [
+     "sticking to a decision once i have made it, even if you see it differently",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "you giving in when we can't agree on something small",
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "changing my mind when you bring a better argument",
+     [
+      4
+     ]
+    ],
+    [
+     "hearing from you, straight, when i was wrong",
+     [
+      4
+     ]
+    ],
+    [
+     "you telling me i was right, once things have calmed down",
+     [
+      1
+     ]
+    ]
+   ],
+   "t": [
+    "being right or understanding",
+    "recht haben oder verstehen",
+    "avoir raison ou comprendre",
+    "tener razón o entender",
+    "أن تكون على حق أم أن تفهم",
+    "быть правым или понять"
+   ],
+   "x": [
+    "this is where the ego speaks. you notice it when being right becomes more important than understanding, and when disagreement feels like disrespect. a relationship is not a contest. whoever can say \"you are right\" without adding anything is the stronger one.",
+    "hier spricht das ego. du erkennst es, wenn recht haben wichtiger wird als verstehen und wenn widerspruch sich wie respektlosigkeit anfühlt. eine beziehung ist kein wettkampf. wer „du hast recht“ sagen kann, ohne etwas anzuhängen, ist der stärkere.",
+    "c'est l'ego qui parle. tu le remarques quand avoir raison devient plus important que comprendre, et quand un désaccord ressemble à un manque de respect. une relation n'est pas une compétition. celui qui peut dire « tu as raison » sans rien ajouter est le plus fort.",
+    "aquí habla el ego. lo notas cuando tener razón se vuelve más importante que entender, y cuando un desacuerdo se siente como una falta de respeto. una relación no es una competición. quien puede decir «tienes razón» sin añadir nada es el más fuerte.",
+    "هنا يتكلم الأنا. تلاحظه حين يصبح أن تكون على حق أهم من أن تفهم، وحين يبدو الخلاف كأنه قلة احترام. العلاقة ليست منافسة. من يستطيع أن يقول «أنت على حق» دون أن يضيف شيئًا هو الأقوى.",
+    "здесь говорит эго. ты замечаешь его, когда быть правым становится важнее, чем понять, и когда несогласие ощущается как неуважение. отношения не соревнование. сильнее тот, кто может сказать «ты прав» и ничего не добавить."
+   ]
+  }
+ ],
  "ui": {
+  "pure_says": ["what pure says", "was pure dazu sagt", "ce que pure en dit", "lo que dice pure", "ما يقوله pure", "что говорит pure"],
+  "pure_says_note": ["read from your own answers, in the light of pure. trust is the foundation.", "aus euren eigenen antworten gelesen, im licht von pure. vertrauen ist das fundament.", "lu dans vos propres réponses, à la lumière de pure. la confiance est le fondement.", "leído en vuestras propias respuestas, a la luz de pure. la confianza es el fundamento.", "مقروء من إجاباتكما، في ضوء pure. الثقة هي الأساس.", "прочитано по вашим собственным ответам, в свете pure. в основе всего доверие."],
+  "pure_says_none": ["nothing in these answers points to control, silence or ego.", "nichts in diesen antworten deutet auf kontrolle, schweigen oder ego.", "rien dans ces réponses ne montre du contrôle, du silence ou de l'ego.", "nada en estas respuestas apunta a control, silencio o ego.", "لا شيء في هذه الإجابات يشير إلى سيطرة أو صمت أو أنا.", "ничто в этих ответах не указывает на контроль, молчание или эго."],
   "tag": [
    "pure pact",
    "pure pact",
